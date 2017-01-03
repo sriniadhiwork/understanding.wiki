@@ -1,6 +1,11 @@
 Linux has many different distributions - a lot of the information is common to all distributions though some may be specific to each.
 
 #Ubuntu
+#Useful commands
+Port forward
+iptables -t nat -A PREROUTING -p tcp --dport 567 -j REDIRECT --to-port 25
+sudo iptables -t nat -I OUTPUT -p tcp -o lo --dport 567 -j REDIRECT --to-ports 25
+
 ##Useful Directories
 
 Many useful information can be found [here](http://www.tldp.org/LDP/sag/html/fs-background.html)
