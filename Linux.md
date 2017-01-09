@@ -3,8 +3,10 @@ Linux has many different distributions - a lot of the information is common to a
 #Ubuntu
 #Useful commands
 Port forward
-iptables -t nat -A PREROUTING -p tcp --dport 567 -j REDIRECT --to-port 25
-sudo iptables -t nat -I OUTPUT -p tcp -o lo --dport 567 -j REDIRECT --to-ports 25
+```
+sudo iptables -t nat -A PREROUTING -p tcp --dport 567 -j REDIRECT --to-port 25
+sudo iptables -t nat -I OUTPUT -p tcp -o lo --dport 11080 -j REDIRECT --to-ports 25
+```
 
 ##Useful Directories
 
