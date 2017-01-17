@@ -2,6 +2,9 @@ Linux has many different distributions - a lot of the information is common to a
 
 #Ubuntu
 #Useful commands
+
+Find ip `dig TXT +short o-o.myaddr.l.google.com @ns1.google.com | awk -F'"' '{ print $2}'`
+
 Port forward
 ```
 sudo iptables -t nat -A PREROUTING -p tcp --dport 11080 -j REDIRECT --to-port 25
